@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+
+# Data (large files — not deployed via git)
+data/workshops/*.pdf
+data/nas_reports/*.pdf
+collector.db
+
+# OS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
